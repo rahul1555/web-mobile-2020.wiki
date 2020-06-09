@@ -25,7 +25,7 @@ wrote a README.MD file for repository
 
 ![](https://github.com/rahul1555/web-mobile-2020/blob/master/documentation/Annotation%202020-06-09%20174752.png)
 
-Creating a branch for your repo and to make a pull request
+7.Creating a branch for your repo and to make a pull request
 * Then i have compared the created branch with the master branch and created pull request to update the changes to the master branch.
 ![](https://github.com/rahul1555/web-mobile-2020/blob/master/documentation/Annotation%202020-06-09%20181030.png)
 ![](https://github.com/rahul1555/web-mobile-2020/blob/master/documentation/Annotation%202020-06-09%20181123.png)
@@ -34,5 +34,13 @@ Creating a branch for your repo and to make a pull request
 * The updated changes can be seen in the master branch source folder as shown below:
 ![](https://github.com/rahul1555/web-mobile-2020/blob/master/documentation/Annotation%202020-06-09%20181947.png)
 
-issues are used to to raise a issue and clarity the doubts by taking help external source.
+8.issues are used to to raise a issue and clarity the doubts by taking help external source.
+![](https://github.com/rahul1555/web-mobile-2020/blob/master/documentation/Annotation%202020-06-09%20184121.png)
+![](https://github.com/rahul1555/web-mobile-2020/blob/master/documentation/Annotation%202020-06-09%20184202.png)
+
+9.Syncing both local repositories with the source and documentation folders with the remote repository
+![](https://github.com/rahul1555/web-mobile-2020/blob/master/documentation/Annotation%202020-06-09%20174136.png)
+![](https://github.com/rahul1555/web-mobile-2020/blob/master/documentation/Annotation%202020-06-09%20185503.png)
+
+
 
