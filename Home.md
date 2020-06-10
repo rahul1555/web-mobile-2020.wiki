@@ -21,11 +21,16 @@ have created a html document and placed it in source folder
 wrote a README.MD file for repository
 ![](https://github.com/rahul1555/web-mobile-2020/blob/master/documentation/Annotation%202020-06-09%20174651.png)
 
-6.Fork any existing repository 
+6.wiki page for ICP1 and in the first ICP ,we have done cloning in github and sync the both remote and desktop github.
+raised an issue and forking of data from an existng resopitory
+![](![](https://github.com/rahul1555/web-mobile-2020/blob/master/documentation/Annotation%202020-06-09%20185503.png))
+
+
+7.Fork any existing repository 
 
 ![](https://github.com/rahul1555/web-mobile-2020/blob/master/documentation/Annotation%202020-06-09%20174752.png)
 
-7.Creating a branch for your repo and to make a pull request
+8.Creating a branch for your repo and to make a pull request
 * Then i have compared the created branch with the master branch and created pull request to update the changes to the master branch.
 ![](https://github.com/rahul1555/web-mobile-2020/blob/master/documentation/Annotation%202020-06-09%20181030.png)
 ![](https://github.com/rahul1555/web-mobile-2020/blob/master/documentation/Annotation%202020-06-09%20181123.png)
@@ -34,11 +39,11 @@ wrote a README.MD file for repository
 * The updated changes can be seen in the master branch source folder as shown below:
 ![](https://github.com/rahul1555/web-mobile-2020/blob/master/documentation/Annotation%202020-06-09%20181947.png)
 
-8.issues are used to to raise a issue and clarity the doubts by taking help external source.
+9.issues are used to to raise a issue and clarity the doubts by taking help external source.
 ![](https://github.com/rahul1555/web-mobile-2020/blob/master/documentation/Annotation%202020-06-09%20184121.png)
 ![](https://github.com/rahul1555/web-mobile-2020/blob/master/documentation/Annotation%202020-06-09%20184202.png)
 
-9.Syncing both local repositories with the source and documentation folders with the remote repository
+10.Syncing both local repositories with the source and documentation folders with the remote repository
 ![](https://github.com/rahul1555/web-mobile-2020/blob/master/documentation/Annotation%202020-06-09%20174136.png)
 ![](https://github.com/rahul1555/web-mobile-2020/blob/master/documentation/Annotation%202020-06-09%20185503.png)
 
