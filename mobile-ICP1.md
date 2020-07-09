@@ -16,6 +16,8 @@
 
 **Simple Login:** Create a basic login application
 
+we have first installed the java and android studio ,then we have created a project and created two pages one for login and other for logout.
+
 ![](https://github.com/rahul1555/web-mobile-2020/blob/master/mobile%20ICP1/documentation/1.png)
 ![](https://github.com/rahul1555/web-mobile-2020/blob/master/mobile%20ICP1/documentation/2.png)
 ![](https://github.com/rahul1555/web-mobile-2020/blob/master/mobile%20ICP1/documentation/3.png)
